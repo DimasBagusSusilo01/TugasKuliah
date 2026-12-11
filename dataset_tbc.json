@@ -1,0 +1,1262 @@
+[
+  {
+    "_id": 176,
+    "tahun_data": 2022,
+    "kabupaten_kota": "Kab.Cilacap",
+    "IR": 58,
+    "CNR": 5689.0,
+    "CFR": 4.0,
+    "SR": 97
+  },
+  {
+    "_id": 177,
+    "tahun_data": 2022,
+    "kabupaten_kota": "Kab.Banyumas",
+    "IR": 948,
+    "CNR": 568.0,
+    "CFR": 9.0,
+    "SR": 84
+  },
+  {
+    "_id": 178,
+    "tahun_data": 2022,
+    "kabupaten_kota": "Kab.Purbalingga",
+    "IR": 85,
+    "CNR": 57.0,
+    "CFR": 4.0,
+    "SR": 93
+  },
+  {
+    "_id": 179,
+    "tahun_data": 2022,
+    "kabupaten_kota": "Kab.Banjarnegara",
+    "IR": 348,
+    "CNR": 659.0,
+    "CFR": 9.0,
+    "SR": 84
+  },
+  {
+    "_id": 180,
+    "tahun_data": 2022,
+    "kabupaten_kota": "Kab.Kebumen",
+    "IR": 49,
+    "CNR": 79.0,
+    "CFR": 4.0,
+    "SR": 92
+  },
+  {
+    "_id": 181,
+    "tahun_data": 2022,
+    "kabupaten_kota": "Kab.Purworejo",
+    "IR": 945,
+    "CNR": 579.0,
+    "CFR": 7.0,
+    "SR": 84
+  },
+  {
+    "_id": 182,
+    "tahun_data": 2022,
+    "kabupaten_kota": "Kab.Wonosobo",
+    "IR": 34,
+    "CNR": 59.0,
+    "CFR": 4.0,
+    "SR": 95
+  },
+  {
+    "_id": 183,
+    "tahun_data": 2022,
+    "kabupaten_kota": "Kab.Magelang",
+    "IR": 594,
+    "CNR": 606.0,
+    "CFR": 9.0,
+    "SR": 86
+  },
+  {
+    "_id": 184,
+    "tahun_data": 2022,
+    "kabupaten_kota": "Kab.Boyolali",
+    "IR": 94,
+    "CNR": 75.0,
+    "CFR": 4.0,
+    "SR": 92
+  },
+  {
+    "_id": 185,
+    "tahun_data": 2022,
+    "kabupaten_kota": "Kab.Klaten",
+    "IR": 394,
+    "CNR": 759.0,
+    "CFR": 8.0,
+    "SR": 85
+  },
+  {
+    "_id": 186,
+    "tahun_data": 2022,
+    "kabupaten_kota": "Kab.Sukoharjo",
+    "IR": 49,
+    "CNR": 70.0,
+    "CFR": 2.0,
+    "SR": 97
+  },
+  {
+    "_id": 187,
+    "tahun_data": 2022,
+    "kabupaten_kota": "Kab.Wonogiri",
+    "IR": 582,
+    "CNR": 670.0,
+    "CFR": 8.0,
+    "SR": 83
+  },
+  {
+    "_id": 188,
+    "tahun_data": 2022,
+    "kabupaten_kota": "Kab.Karanganyar",
+    "IR": 2835,
+    "CNR": 1234.0,
+    "CFR": 14.0,
+    "SR": 74
+  },
+  {
+    "_id": 189,
+    "tahun_data": 2022,
+    "kabupaten_kota": "Kab.Sragen",
+    "IR": 39,
+    "CNR": 57.0,
+    "CFR": 4.0,
+    "SR": 95
+  },
+  {
+    "_id": 190,
+    "tahun_data": 2022,
+    "kabupaten_kota": "Kab.Grobogan",
+    "IR": 5922,
+    "CNR": 5790.0,
+    "CFR": 12.0,
+    "SR": 76
+  },
+  {
+    "_id": 191,
+    "tahun_data": 2022,
+    "kabupaten_kota": "Kab.Blora",
+    "IR": 95,
+    "CNR": 46.0,
+    "CFR": 4.0,
+    "SR": 93
+  },
+  {
+    "_id": 192,
+    "tahun_data": 2022,
+    "kabupaten_kota": "Kab.Rembang",
+    "IR": 5823,
+    "CNR": 5995.0,
+    "CFR": 12.0,
+    "SR": 81
+  },
+  {
+    "_id": 193,
+    "tahun_data": 2022,
+    "kabupaten_kota": "Kab.Pati",
+    "IR": 95,
+    "CNR": 60.0,
+    "CFR": 3.0,
+    "SR": 94
+  },
+  {
+    "_id": 194,
+    "tahun_data": 2022,
+    "kabupaten_kota": "Kab.Kudus",
+    "IR": 8252,
+    "CNR": 8547.0,
+    "CFR": 10.0,
+    "SR": 74
+  },
+  {
+    "_id": 195,
+    "tahun_data": 2022,
+    "kabupaten_kota": "Kab.Jepara",
+    "IR": 49,
+    "CNR": 83.0,
+    "CFR": 3.0,
+    "SR": 94
+  },
+  {
+    "_id": 196,
+    "tahun_data": 2022,
+    "kabupaten_kota": "Kab.Demak",
+    "IR": 8424,
+    "CNR": 8543.0,
+    "CFR": 14.0,
+    "SR": 75
+  },
+  {
+    "_id": 197,
+    "tahun_data": 2022,
+    "kabupaten_kota": "Kab.Semarang",
+    "IR": 49,
+    "CNR": 86.0,
+    "CFR": 2.0,
+    "SR": 94
+  },
+  {
+    "_id": 198,
+    "tahun_data": 2022,
+    "kabupaten_kota": "Kab.Temanggung",
+    "IR": 8499,
+    "CNR": 9533.0,
+    "CFR": 15.0,
+    "SR": 73
+  },
+  {
+    "_id": 199,
+    "tahun_data": 2022,
+    "kabupaten_kota": "Kab.Kendal",
+    "IR": 84,
+    "CNR": 95.0,
+    "CFR": 3.0,
+    "SR": 75
+  },
+  {
+    "_id": 200,
+    "tahun_data": 2022,
+    "kabupaten_kota": "Kab.Batang",
+    "IR": 8252,
+    "CNR": 4353.0,
+    "CFR": 13.0,
+    "SR": 74
+  },
+  {
+    "_id": 201,
+    "tahun_data": 2022,
+    "kabupaten_kota": "Kab.Pekalongan",
+    "IR": 952,
+    "CNR": 953.0,
+    "CFR": 4.0,
+    "SR": 83
+  },
+  {
+    "_id": 202,
+    "tahun_data": 2022,
+    "kabupaten_kota": "Kab.Pemalang",
+    "IR": 3950,
+    "CNR": 5932.0,
+    "CFR": 10.0,
+    "SR": 74
+  },
+  {
+    "_id": 203,
+    "tahun_data": 2022,
+    "kabupaten_kota": "Kab.Tegal",
+    "IR": 845,
+    "CNR": 954.0,
+    "CFR": 3.0,
+    "SR": 91
+  },
+  {
+    "_id": 204,
+    "tahun_data": 2022,
+    "kabupaten_kota": "Kab.Brebes",
+    "IR": 3452,
+    "CNR": 3495.0,
+    "CFR": 11.0,
+    "SR": 75
+  },
+  {
+    "_id": 205,
+    "tahun_data": 2022,
+    "kabupaten_kota": "Kota Magelang",
+    "IR": 859,
+    "CNR": 349.0,
+    "CFR": 4.0,
+    "SR": 85
+  },
+  {
+    "_id": 206,
+    "tahun_data": 2022,
+    "kabupaten_kota": "Kota Surakarta",
+    "IR": 3592,
+    "CNR": 3495.0,
+    "CFR": 12.0,
+    "SR": 73
+  },
+  {
+    "_id": 207,
+    "tahun_data": 2022,
+    "kabupaten_kota": "Kota Salatiga",
+    "IR": 592,
+    "CNR": 853.0,
+    "CFR": 5.0,
+    "SR": 84
+  },
+  {
+    "_id": 208,
+    "tahun_data": 2022,
+    "kabupaten_kota": "Kota Semarang",
+    "IR": 9429,
+    "CNR": 8535.0,
+    "CFR": 14.0,
+    "SR": 79
+  },
+  {
+    "_id": 209,
+    "tahun_data": 2022,
+    "kabupaten_kota": "Kota Pekalongan",
+    "IR": 492,
+    "CNR": 485.0,
+    "CFR": 3.0,
+    "SR": 84
+  },
+  {
+    "_id": 210,
+    "tahun_data": 2022,
+    "kabupaten_kota": "Kota Tegal",
+    "IR": 9342,
+    "CNR": 5835.0,
+    "CFR": 9.0,
+    "SR": 79
+  },
+  {
+    "_id": 211,
+    "tahun_data": 2023,
+    "kabupaten_kota": "Kab.Cilacap",
+    "IR": 94,
+    "CNR": 93.0,
+    "CFR": 4.0,
+    "SR": 94
+  },
+  {
+    "_id": 212,
+    "tahun_data": 2023,
+    "kabupaten_kota": "Kab.Banyumas",
+    "IR": 482,
+    "CNR": 747.0,
+    "CFR": 7.0,
+    "SR": 85
+  },
+  {
+    "_id": 213,
+    "tahun_data": 2023,
+    "kabupaten_kota": "Kab.Purbalingga",
+    "IR": 95,
+    "CNR": 92.0,
+    "CFR": 4.0,
+    "SR": 95
+  },
+  {
+    "_id": 214,
+    "tahun_data": 2023,
+    "kabupaten_kota": "Kab.Banjarnegara",
+    "IR": 752,
+    "CNR": 927.0,
+    "CFR": 9.0,
+    "SR": 85
+  },
+  {
+    "_id": 215,
+    "tahun_data": 2023,
+    "kabupaten_kota": "Kab.Kebumen",
+    "IR": 84,
+    "CNR": 84.0,
+    "CFR": 4.0,
+    "SR": 93
+  },
+  {
+    "_id": 216,
+    "tahun_data": 2023,
+    "kabupaten_kota": "Kab.Purworejo",
+    "IR": 582,
+    "CNR": 727.0,
+    "CFR": 9.0,
+    "SR": 85
+  },
+  {
+    "_id": 217,
+    "tahun_data": 2023,
+    "kabupaten_kota": "Kab.Wonosobo",
+    "IR": 85,
+    "CNR": 83.0,
+    "CFR": 3.0,
+    "SR": 93
+  },
+  {
+    "_id": 218,
+    "tahun_data": 2023,
+    "kabupaten_kota": "Kab.Magelang",
+    "IR": 238,
+    "CNR": 737.0,
+    "CFR": 8.0,
+    "SR": 85
+  },
+  {
+    "_id": 219,
+    "tahun_data": 2023,
+    "kabupaten_kota": "Kab.Boyolali",
+    "IR": 85,
+    "CNR": 94.0,
+    "CFR": 4.0,
+    "SR": 93
+  },
+  {
+    "_id": 220,
+    "tahun_data": 2023,
+    "kabupaten_kota": "Kab.Klaten",
+    "IR": 238,
+    "CNR": 646.0,
+    "CFR": 4.0,
+    "SR": 85
+  },
+  {
+    "_id": 221,
+    "tahun_data": 2023,
+    "kabupaten_kota": "Kab.Sukoharjo",
+    "IR": 85,
+    "CNR": 83.0,
+    "CFR": 6.0,
+    "SR": 93
+  },
+  {
+    "_id": 222,
+    "tahun_data": 2023,
+    "kabupaten_kota": "Kab.Wonogiri",
+    "IR": 375,
+    "CNR": 828.0,
+    "CFR": 8.0,
+    "SR": 84
+  },
+  {
+    "_id": 223,
+    "tahun_data": 2023,
+    "kabupaten_kota": "Kab.Karanganyar",
+    "IR": 8522,
+    "CNR": 2338.0,
+    "CFR": 11.0,
+    "SR": 73
+  },
+  {
+    "_id": 224,
+    "tahun_data": 2023,
+    "kabupaten_kota": "Kab.Sragen",
+    "IR": 48,
+    "CNR": 94.0,
+    "CFR": 3.0,
+    "SR": 94
+  },
+  {
+    "_id": 225,
+    "tahun_data": 2023,
+    "kabupaten_kota": "Kab.Grobogan",
+    "IR": 2384,
+    "CNR": 2737.0,
+    "CFR": 11.0,
+    "SR": 72
+  },
+  {
+    "_id": 226,
+    "tahun_data": 2023,
+    "kabupaten_kota": "Kab.Blora",
+    "IR": 38,
+    "CNR": 93.0,
+    "CFR": 3.0,
+    "SR": 94
+  },
+  {
+    "_id": 227,
+    "tahun_data": 2023,
+    "kabupaten_kota": "Kab.Rembang",
+    "IR": 8452,
+    "CNR": 3643.0,
+    "CFR": 10.0,
+    "SR": 83
+  },
+  {
+    "_id": 228,
+    "tahun_data": 2023,
+    "kabupaten_kota": "Kab.Pati",
+    "IR": 95,
+    "CNR": 93.0,
+    "CFR": 2.2,
+    "SR": 94
+  },
+  {
+    "_id": 229,
+    "tahun_data": 2023,
+    "kabupaten_kota": "Kab.Kudus",
+    "IR": 3724,
+    "CNR": 8845.0,
+    "CFR": 10.0,
+    "SR": 75
+  },
+  {
+    "_id": 230,
+    "tahun_data": 2023,
+    "kabupaten_kota": "Kab.Jepara",
+    "IR": 85,
+    "CNR": 89.0,
+    "CFR": 3.0,
+    "SR": 93
+  },
+  {
+    "_id": 231,
+    "tahun_data": 2023,
+    "kabupaten_kota": "Kab.Demak",
+    "IR": 8542,
+    "CNR": 6364.0,
+    "CFR": 9.0,
+    "SR": 74
+  },
+  {
+    "_id": 232,
+    "tahun_data": 2023,
+    "kabupaten_kota": "Kab.Semarang",
+    "IR": 74,
+    "CNR": 95.0,
+    "CFR": 4.0,
+    "SR": 95
+  },
+  {
+    "_id": 233,
+    "tahun_data": 2023,
+    "kabupaten_kota": "Kab.Temanggung",
+    "IR": 7425,
+    "CNR": 6263.0,
+    "CFR": 9.0,
+    "SR": 75
+  },
+  {
+    "_id": 234,
+    "tahun_data": 2023,
+    "kabupaten_kota": "Kab.Kendal",
+    "IR": 84,
+    "CNR": 98.0,
+    "CFR": 4.0,
+    "SR": 95
+  },
+  {
+    "_id": 235,
+    "tahun_data": 2023,
+    "kabupaten_kota": "Kab.Batang",
+    "IR": 7423,
+    "CNR": 1537.0,
+    "CFR": 10.0,
+    "SR": 75
+  },
+  {
+    "_id": 236,
+    "tahun_data": 2023,
+    "kabupaten_kota": "Kab.Pekalongan",
+    "IR": 742,
+    "CNR": 569.0,
+    "CFR": 5.7,
+    "SR": 85
+  },
+  {
+    "_id": 237,
+    "tahun_data": 2023,
+    "kabupaten_kota": "Kab.Pemalang",
+    "IR": 8424,
+    "CNR": 2344.0,
+    "CFR": 12.0,
+    "SR": 74
+  },
+  {
+    "_id": 238,
+    "tahun_data": 2023,
+    "kabupaten_kota": "Kab.Tegal",
+    "IR": 743,
+    "CNR": 569.0,
+    "CFR": 5.7,
+    "SR": 84
+  },
+  {
+    "_id": 239,
+    "tahun_data": 2023,
+    "kabupaten_kota": "Kab.Brebes",
+    "IR": 4723,
+    "CNR": 9439.0,
+    "CFR": 10.0,
+    "SR": 74
+  },
+  {
+    "_id": 240,
+    "tahun_data": 2023,
+    "kabupaten_kota": "Kota Magelang",
+    "IR": 482,
+    "CNR": 568.0,
+    "CFR": 5.0,
+    "SR": 82
+  },
+  {
+    "_id": 241,
+    "tahun_data": 2023,
+    "kabupaten_kota": "Kota Surakarta",
+    "IR": 3842,
+    "CNR": 3467.0,
+    "CFR": 12.0,
+    "SR": 74
+  },
+  {
+    "_id": 242,
+    "tahun_data": 2023,
+    "kabupaten_kota": "Kota Salatiga",
+    "IR": 842,
+    "CNR": 785.0,
+    "CFR": 4.0,
+    "SR": 84
+  },
+  {
+    "_id": 243,
+    "tahun_data": 2023,
+    "kabupaten_kota": "Kota Semarang",
+    "IR": 8429,
+    "CNR": 4789.0,
+    "CFR": 8.0,
+    "SR": 81
+  },
+  {
+    "_id": 244,
+    "tahun_data": 2023,
+    "kabupaten_kota": "Kota Pekalongan",
+    "IR": 852,
+    "CNR": 457.0,
+    "CFR": 5.7,
+    "SR": 83
+  },
+  {
+    "_id": 245,
+    "tahun_data": 2023,
+    "kabupaten_kota": "Kota Tegal",
+    "IR": 7424,
+    "CNR": 2368.0,
+    "CFR": 9.0,
+    "SR": 74
+  },
+  {
+    "_id": 246,
+    "tahun_data": 2024,
+    "kabupaten_kota": "Kab.Cilacap",
+    "IR": 84,
+    "CNR": 87.0,
+    "CFR": 4.0,
+    "SR": 95
+  },
+  {
+    "_id": 247,
+    "tahun_data": 2024,
+    "kabupaten_kota": "Kab.Banyumas",
+    "IR": 842,
+    "CNR": 670.0,
+    "CFR": 7.0,
+    "SR": 84
+  },
+  {
+    "_id": 248,
+    "tahun_data": 2024,
+    "kabupaten_kota": "Kab.Purbalingga",
+    "IR": 48,
+    "CNR": 57.0,
+    "CFR": 3.0,
+    "SR": 95
+  },
+  {
+    "_id": 249,
+    "tahun_data": 2024,
+    "kabupaten_kota": "Kab.Banjarnegara",
+    "IR": 384,
+    "CNR": 688.0,
+    "CFR": 7.0,
+    "SR": 84
+  },
+  {
+    "_id": 250,
+    "tahun_data": 2024,
+    "kabupaten_kota": "Kab.Kebumen",
+    "IR": 83,
+    "CNR": 67.0,
+    "CFR": 4.0,
+    "SR": 97
+  },
+  {
+    "_id": 251,
+    "tahun_data": 2024,
+    "kabupaten_kota": "Kab.Purworejo",
+    "IR": 842,
+    "CNR": 787.0,
+    "CFR": 9.0,
+    "SR": 85
+  },
+  {
+    "_id": 252,
+    "tahun_data": 2024,
+    "kabupaten_kota": "Kab.Wonosobo",
+    "IR": 48,
+    "CNR": 68.0,
+    "CFR": 4.0,
+    "SR": 95
+  },
+  {
+    "_id": 253,
+    "tahun_data": 2024,
+    "kabupaten_kota": "Kab.Magelang",
+    "IR": 834,
+    "CNR": 474.0,
+    "CFR": 8.0,
+    "SR": 85
+  },
+  {
+    "_id": 254,
+    "tahun_data": 2024,
+    "kabupaten_kota": "Kab.Boyolali",
+    "IR": 84,
+    "CNR": 45.0,
+    "CFR": 4.0,
+    "SR": 95
+  },
+  {
+    "_id": 255,
+    "tahun_data": 2024,
+    "kabupaten_kota": "Kab.Klaten",
+    "IR": 844,
+    "CNR": 765.0,
+    "CFR": 7.0,
+    "SR": 84
+  },
+  {
+    "_id": 256,
+    "tahun_data": 2024,
+    "kabupaten_kota": "Kab.Sukoharjo",
+    "IR": 84,
+    "CNR": 45.0,
+    "CFR": 3.0,
+    "SR": 95
+  },
+  {
+    "_id": 257,
+    "tahun_data": 2024,
+    "kabupaten_kota": "Kab.Wonogiri",
+    "IR": 832,
+    "CNR": 757.0,
+    "CFR": 7.0,
+    "SR": 85
+  },
+  {
+    "_id": 258,
+    "tahun_data": 2024,
+    "kabupaten_kota": "Kab.Karanganyar",
+    "IR": 4234,
+    "CNR": 6954.0,
+    "CFR": 10.0,
+    "SR": 74
+  },
+  {
+    "_id": 259,
+    "tahun_data": 2024,
+    "kabupaten_kota": "Kab.Sragen",
+    "IR": 84,
+    "CNR": 57.0,
+    "CFR": 3.0,
+    "SR": 95
+  },
+  {
+    "_id": 260,
+    "tahun_data": 2024,
+    "kabupaten_kota": "Kab.Grobogan",
+    "IR": 8238,
+    "CNR": 4688.0,
+    "CFR": 11.0,
+    "SR": 75
+  },
+  {
+    "_id": 261,
+    "tahun_data": 2024,
+    "kabupaten_kota": "Kab.Blora",
+    "IR": 85,
+    "CNR": 68.0,
+    "CFR": 3.0,
+    "SR": 95
+  },
+  {
+    "_id": 262,
+    "tahun_data": 2024,
+    "kabupaten_kota": "Kab.Rembang",
+    "IR": 8423,
+    "CNR": 6944.0,
+    "CFR": 10.0,
+    "SR": 80
+  },
+  {
+    "_id": 263,
+    "tahun_data": 2024,
+    "kabupaten_kota": "Kab.Pati",
+    "IR": 83,
+    "CNR": 46.0,
+    "CFR": 3.0,
+    "SR": 95
+  },
+  {
+    "_id": 264,
+    "tahun_data": 2024,
+    "kabupaten_kota": "Kab.Kudus",
+    "IR": 8423,
+    "CNR": 6795.0,
+    "CFR": 10.0,
+    "SR": 77
+  },
+  {
+    "_id": 265,
+    "tahun_data": 2024,
+    "kabupaten_kota": "Kab.Jepara",
+    "IR": 84,
+    "CNR": 57.0,
+    "CFR": 5.0,
+    "SR": 95
+  },
+  {
+    "_id": 266,
+    "tahun_data": 2024,
+    "kabupaten_kota": "Kab.Demak",
+    "IR": 3842,
+    "CNR": 7595.0,
+    "CFR": 12.0,
+    "SR": 75
+  },
+  {
+    "_id": 267,
+    "tahun_data": 2024,
+    "kabupaten_kota": "Kab.Semarang",
+    "IR": 84,
+    "CNR": 58.0,
+    "CFR": 4.0,
+    "SR": 95
+  },
+  {
+    "_id": 268,
+    "tahun_data": 2024,
+    "kabupaten_kota": "Kab.Temanggung",
+    "IR": 2384,
+    "CNR": 5795.0,
+    "CFR": 14.0,
+    "SR": 74
+  },
+  {
+    "_id": 269,
+    "tahun_data": 2024,
+    "kabupaten_kota": "Kab.Kendal",
+    "IR": 43,
+    "CNR": 86.0,
+    "CFR": 4.0,
+    "SR": 95
+  },
+  {
+    "_id": 270,
+    "tahun_data": 2024,
+    "kabupaten_kota": "Kab.Batang",
+    "IR": 8423,
+    "CNR": 6794.0,
+    "CFR": 13.0,
+    "SR": 74
+  },
+  {
+    "_id": 271,
+    "tahun_data": 2024,
+    "kabupaten_kota": "Kab.Pekalongan",
+    "IR": 842,
+    "CNR": 648.0,
+    "CFR": 5.9,
+    "SR": 85
+  },
+  {
+    "_id": 272,
+    "tahun_data": 2024,
+    "kabupaten_kota": "Kab.Pemalang",
+    "IR": 4932,
+    "CNR": 4689.0,
+    "CFR": 10.0,
+    "SR": 74
+  },
+  {
+    "_id": 273,
+    "tahun_data": 2024,
+    "kabupaten_kota": "Kab.Tegal",
+    "IR": 942,
+    "CNR": 468.0,
+    "CFR": 7.0,
+    "SR": 85
+  },
+  {
+    "_id": 274,
+    "tahun_data": 2024,
+    "kabupaten_kota": "Kab.Brebes",
+    "IR": 9424,
+    "CNR": 4689.0,
+    "CFR": 9.0,
+    "SR": 74
+  },
+  {
+    "_id": 275,
+    "tahun_data": 2024,
+    "kabupaten_kota": "Kota Magelang",
+    "IR": 432,
+    "CNR": 468.0,
+    "CFR": 4.0,
+    "SR": 84
+  },
+  {
+    "_id": 276,
+    "tahun_data": 2024,
+    "kabupaten_kota": "Kota Surakarta",
+    "IR": 7479,
+    "CNR": 4689.0,
+    "CFR": 12.0,
+    "SR": 74
+  },
+  {
+    "_id": 277,
+    "tahun_data": 2024,
+    "kabupaten_kota": "Kota Salatiga",
+    "IR": 3424,
+    "CNR": 357.0,
+    "CFR": 4.0,
+    "SR": 84
+  },
+  {
+    "_id": 278,
+    "tahun_data": 2024,
+    "kabupaten_kota": "Kota Semarang",
+    "IR": 2345,
+    "CNR": 4859.0,
+    "CFR": 13.0,
+    "SR": 79
+  },
+  {
+    "_id": 279,
+    "tahun_data": 2024,
+    "kabupaten_kota": "Kota Pekalongan",
+    "IR": 435,
+    "CNR": 645.0,
+    "CFR": 4.0,
+    "SR": 84
+  },
+  {
+    "_id": 280,
+    "tahun_data": 2024,
+    "kabupaten_kota": "Kota Tegal",
+    "IR": 4623,
+    "CNR": 5699.0,
+    "CFR": 11.0,
+    "SR": 75
+  },
+  {
+    "_id": 281,
+    "tahun_data": 2025,
+    "kabupaten_kota": "Kab.Cilacap",
+    "IR": 85,
+    "CNR": 96.0,
+    "CFR": 4.0,
+    "SR": 94
+  },
+  {
+    "_id": 282,
+    "tahun_data": 2025,
+    "kabupaten_kota": "Kab.Banyumas",
+    "IR": 863,
+    "CNR": 854.0,
+    "CFR": 7.0,
+    "SR": 84
+  },
+  {
+    "_id": 283,
+    "tahun_data": 2025,
+    "kabupaten_kota": "Kab.Purbalingga",
+    "IR": 85,
+    "CNR": 67.0,
+    "CFR": 2.0,
+    "SR": 93
+  },
+  {
+    "_id": 284,
+    "tahun_data": 2025,
+    "kabupaten_kota": "Kab.Banjarnegara",
+    "IR": 854,
+    "CNR": 764.0,
+    "CFR": 7.0,
+    "SR": 84
+  },
+  {
+    "_id": 285,
+    "tahun_data": 2025,
+    "kabupaten_kota": "Kab.Kebumen",
+    "IR": 84,
+    "CNR": 67.0,
+    "CFR": 4.0,
+    "SR": 93
+  },
+  {
+    "_id": 286,
+    "tahun_data": 2025,
+    "kabupaten_kota": "Kab.Purworejo",
+    "IR": 845,
+    "CNR": 876.0,
+    "CFR": 9.0,
+    "SR": 85
+  },
+  {
+    "_id": 287,
+    "tahun_data": 2025,
+    "kabupaten_kota": "Kab.Wonosobo",
+    "IR": 34,
+    "CNR": 78.0,
+    "CFR": 4.0,
+    "SR": 95
+  },
+  {
+    "_id": 288,
+    "tahun_data": 2025,
+    "kabupaten_kota": "Kab.Magelang",
+    "IR": 852,
+    "CNR": 658.0,
+    "CFR": 9.0,
+    "SR": 83
+  },
+  {
+    "_id": 289,
+    "tahun_data": 2025,
+    "kabupaten_kota": "Kab.Boyolali",
+    "IR": 59,
+    "CNR": 67.0,
+    "CFR": 4.0,
+    "SR": 95
+  },
+  {
+    "_id": 290,
+    "tahun_data": 2025,
+    "kabupaten_kota": "Kab.Klaten",
+    "IR": 458,
+    "CNR": 658.0,
+    "CFR": 4.0,
+    "SR": 84
+  },
+  {
+    "_id": 291,
+    "tahun_data": 2025,
+    "kabupaten_kota": "Kab.Sukoharjo",
+    "IR": 58,
+    "CNR": 57.0,
+    "CFR": 4.0,
+    "SR": 95
+  },
+  {
+    "_id": 292,
+    "tahun_data": 2025,
+    "kabupaten_kota": "Kab.Wonogiri",
+    "IR": 893,
+    "CNR": 658.0,
+    "CFR": 10.0,
+    "SR": 83
+  },
+  {
+    "_id": 293,
+    "tahun_data": 2025,
+    "kabupaten_kota": "Kab.Karanganyar",
+    "IR": 9532,
+    "CNR": 1346.0,
+    "CFR": 11.0,
+    "SR": 75
+  },
+  {
+    "_id": 294,
+    "tahun_data": 2025,
+    "kabupaten_kota": "Kab.Sragen",
+    "IR": 95,
+    "CNR": 78.0,
+    "CFR": 4.0,
+    "SR": 94
+  },
+  {
+    "_id": 295,
+    "tahun_data": 2025,
+    "kabupaten_kota": "Kab.Grobogan",
+    "IR": 3852,
+    "CNR": 4578.0,
+    "CFR": 11.0,
+    "SR": 75
+  },
+  {
+    "_id": 296,
+    "tahun_data": 2025,
+    "kabupaten_kota": "Kab.Blora",
+    "IR": 93,
+    "CNR": 45.0,
+    "CFR": 3.0,
+    "SR": 94
+  },
+  {
+    "_id": 297,
+    "tahun_data": 2025,
+    "kabupaten_kota": "Kab.Rembang",
+    "IR": 5352,
+    "CNR": 9675.0,
+    "CFR": 10.0,
+    "SR": 83
+  },
+  {
+    "_id": 298,
+    "tahun_data": 2025,
+    "kabupaten_kota": "Kab.Pati",
+    "IR": 53,
+    "CNR": 56.0,
+    "CFR": 4.0,
+    "SR": 94
+  },
+  {
+    "_id": 299,
+    "tahun_data": 2025,
+    "kabupaten_kota": "Kab.Kudus",
+    "IR": 8352,
+    "CNR": 8654.0,
+    "CFR": 9.0,
+    "SR": 79
+  },
+  {
+    "_id": 300,
+    "tahun_data": 2025,
+    "kabupaten_kota": "Kab.Jepara",
+    "IR": 85,
+    "CNR": 45.0,
+    "CFR": 4.0,
+    "SR": 98
+  },
+  {
+    "_id": 301,
+    "tahun_data": 2025,
+    "kabupaten_kota": "Kab.Demak",
+    "IR": 3243,
+    "CNR": 7854.0,
+    "CFR": 12.0,
+    "SR": 80
+  },
+  {
+    "_id": 302,
+    "tahun_data": 2025,
+    "kabupaten_kota": "Kab.Semarang",
+    "IR": 54,
+    "CNR": 68.0,
+    "CFR": 4.0,
+    "SR": 95
+  },
+  {
+    "_id": 303,
+    "tahun_data": 2025,
+    "kabupaten_kota": "Kab.Temanggung",
+    "IR": 5433,
+    "CNR": 9786.0,
+    "CFR": 12.0,
+    "SR": 79
+  },
+  {
+    "_id": 304,
+    "tahun_data": 2025,
+    "kabupaten_kota": "Kab.Kendal",
+    "IR": 54,
+    "CNR": 68.0,
+    "CFR": 5.0,
+    "SR": 95
+  },
+  {
+    "_id": 305,
+    "tahun_data": 2025,
+    "kabupaten_kota": "Kab.Batang",
+    "IR": 6483,
+    "CNR": 6794.0,
+    "CFR": 12.0,
+    "SR": 74
+  },
+  {
+    "_id": 306,
+    "tahun_data": 2025,
+    "kabupaten_kota": "Kab.Pekalongan",
+    "IR": 863,
+    "CNR": 769.0,
+    "CFR": 8.0,
+    "SR": 84
+  },
+  {
+    "_id": 307,
+    "tahun_data": 2025,
+    "kabupaten_kota": "Kab.Pemalang",
+    "IR": 8533,
+    "CNR": 6976.0,
+    "CFR": 12.0,
+    "SR": 75
+  },
+  {
+    "_id": 308,
+    "tahun_data": 2025,
+    "kabupaten_kota": "Kab.Tegal",
+    "IR": 493,
+    "CNR": 696.0,
+    "CFR": 6.1,
+    "SR": 90
+  },
+  {
+    "_id": 309,
+    "tahun_data": 2025,
+    "kabupaten_kota": "Kab.Brebes",
+    "IR": 4353,
+    "CNR": 5684.0,
+    "CFR": 10.0,
+    "SR": 75
+  },
+  {
+    "_id": 310,
+    "tahun_data": 2025,
+    "kabupaten_kota": "Kota Magelang",
+    "IR": 535,
+    "CNR": 685.0,
+    "CFR": 4.0,
+    "SR": 85
+  },
+  {
+    "_id": 311,
+    "tahun_data": 2025,
+    "kabupaten_kota": "Kota Surakarta",
+    "IR": 8363,
+    "CNR": 8655.0,
+    "CFR": 13.0,
+    "SR": 79
+  },
+  {
+    "_id": 312,
+    "tahun_data": 2025,
+    "kabupaten_kota": "Kota Salatiga",
+    "IR": 835,
+    "CNR": 796.0,
+    "CFR": 4.0,
+    "SR": 93
+  },
+  {
+    "_id": 313,
+    "tahun_data": 2025,
+    "kabupaten_kota": "Kota Semarang",
+    "IR": 5835,
+    "CNR": 7997.0,
+    "CFR": 12.0,
+    "SR": 84
+  },
+  {
+    "_id": 314,
+    "tahun_data": 2025,
+    "kabupaten_kota": "Kota Pekalongan",
+    "IR": 845,
+    "CNR": 568.0,
+    "CFR": 4.0,
+    "SR": 85
+  },
+  {
+    "_id": 315,
+    "tahun_data": 2025,
+    "kabupaten_kota": "Kota Tegal",
+    "IR": 3456,
+    "CNR": 5689.0,
+    "CFR": 9.0,
+    "SR": 91
+  }
+]

@@ -1,0 +1,326 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Pemantauan Penyakit TBC</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="tbc.css">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        
+    <!-- HEADER -->
+    <header class="dashboard-header">
+
+        <!-- BAGIAN ATAS -->
+        <div class="header-top">
+            <div class="header-brand">
+            <div class="header-icon">🩺</div>
+            <div>
+                <p class="header-label">DATA SCIENCE</p>
+                <p class="header-sub-label">HEALTH ANALYTICS</p>
+            </div>
+        </div>
+
+        <div class="header-period"> 2022 — 2025</div>
+        </div>
+
+        <!-- JUDUL TENGAH -->
+        <div class="header-title">
+            <h1>Pemantauan Penyakit TBC</h1>
+            <p class="header-description">Analisis Data Tuberkulosis Provinsi Jawa Tengah </p>
+        </div>
+
+        <!-- IDENTITAS ANGGOTA -->
+        <div class="header-bottom">
+        <div class="header-members">
+            <p class="member-label">ANGGOTA KELOMPOK</p>
+            <p>Dimas Bagus Susilo · 23090250003</p>
+            <p>Zah Aryati Salsabila · 23090250014</p>
+        </div>
+        </div>
+
+    </header>
+
+        <!-- FILTER -->
+        <section class="filter-section">
+            <div class="section-heading">
+                <div>
+                    <h2>Filter Data</h2>
+                    <p>Pilih tahun dan wilayah untuk melihat data</p>
+                </div>
+            </div>
+
+            <div class="filter-controls">
+                <div class="filter-group">
+                    <label for="filter-tahun">Tahun</label>
+                    <select id="filter-tahun">
+                        <option value="semua">Semua Tahun</option>
+                        <option value="2022">2022</option>
+                        <option value="2023">2023</option>
+                        <option value="2024">2024</option>
+                        <option value="2025">2025</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="filter-wilayah">Kabupaten/Kota</label>
+                    <select id="filter-wilayah">
+                        <option value="semua">Semua Kabupaten/Kota</option>
+                    </select>
+                </div>
+
+                <button id="reset-filter" class="reset-button">
+                    Reset Filter
+                </button>
+            </div>
+        </section>
+
+
+        <!-- KPI CARDS -->
+        <section class="kpi-section">
+            <div class="section-heading">
+                <div>
+                    <h2>Ringkasan Indikator</h2>
+                    <p>Gambaran umum berdasarkan data yang dipilih</p>
+                </div>
+            </div>
+
+            <div class="kpi-grid">
+
+                <div class="kpi-card kpi-blue">
+                    <div class="kpi-top">
+                        <span class="kpi-name">IR</span>
+                        <span class="kpi-icon">↗</span>
+                    </div>
+                    <h3 id="kpi-ir">-</h3>
+                    <p>Indikator IR</p>
+                </div>
+
+                <div class="kpi-card kpi-purple">
+                    <div class="kpi-top">
+                        <span class="kpi-name">CNR</span>
+                        <span class="kpi-icon">◎</span>
+                    </div>
+                    <h3 id="kpi-cnr">-</h3>
+                    <p>Indikator CNR</p>
+                </div>
+
+                <div class="kpi-card kpi-orange">
+                    <div class="kpi-top">
+                        <span class="kpi-name">CFR</span>
+                        <span class="kpi-icon">⌁</span>
+                    </div>
+                    <h3 id="kpi-cfr">-</h3>
+                    <p>Indikator CFR</p>
+                </div>
+
+                <div class="kpi-card kpi-green">
+                    <div class="kpi-top">
+                        <span class="kpi-name">SR</span>
+                        <span class="kpi-icon">✓</span>
+                    </div>
+                    <h3 id="kpi-sr">-</h3>
+                    <p>Indikator SR</p>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- TREND CHARTS -->
+        <section class="chart-section">
+            <div class="section-heading">
+                <div>
+                    <h2>Tren Indikator TBC</h2>
+                    <p>Perubahan indikator dari tahun ke tahun</p>
+                </div>
+                <span class="section-tag">Analisis Tren</span>
+            </div>
+
+            <div class="chart-grid">
+
+                <div class="chart-card">
+                    <div class="chart-title">
+                        <div>
+                            <h3>Tren IR</h3>
+                            <p>Indikator IR per tahun</p>
+                        </div>
+                        <span class="chart-dot dot-blue"></span>
+                    </div>
+                    <div class="chart-wrapper">
+                        <canvas id="chart-ir"></canvas>
+                    </div>
+                </div>
+
+                <div class="chart-card">
+                    <div class="chart-title">
+                        <div>
+                            <h3>Tren CNR</h3>
+                            <p>Indikator CNR per tahun</p>
+                        </div>
+                        <span class="chart-dot dot-purple"></span>
+                    </div>
+                    <div class="chart-wrapper">
+                        <canvas id="chart-cnr"></canvas>
+                    </div>
+                </div>
+
+                <div class="chart-card">
+                    <div class="chart-title">
+                        <div>
+                            <h3>Tren CFR</h3>
+                            <p>Indikator CFR per tahun</p>
+                        </div>
+                        <span class="chart-dot dot-orange"></span>
+                    </div>
+                    <div class="chart-wrapper">
+                        <canvas id="chart-cfr"></canvas>
+                    </div>
+                </div>
+
+                <div class="chart-card">
+                    <div class="chart-title">
+                        <div>
+                            <h3>Tren SR</h3>
+                            <p>Indikator SR per tahun</p>
+                        </div>
+                        <span class="chart-dot dot-green"></span>
+                    </div>
+                    <div class="chart-wrapper">
+                        <canvas id="chart-sr"></canvas>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- REGIONAL COMPARISON -->
+        <section class="chart-section">
+            <div class="section-heading">
+                <div>
+                    <h2>Perbandingan Kabupaten/Kota</h2>
+                    <p>Melihat perbedaan nilai indikator antarwilayah</p>
+                </div>
+            </div>
+
+            <div class="chart-card ranking-card">
+                <div class="ranking-controls">
+                    <div>
+                        <h3>Peringkat Wilayah</h3>
+                        <p>10 kabupaten/kota dengan nilai tertinggi</p>
+                    </div>
+
+                    <select id="filter-indikator">
+                        <option value="IR">IR</option>
+                        <option value="CNR">CNR</option>
+                        <option value="CFR">CFR</option>
+                        <option value="SR">SR</option>
+                    </select>
+                </div>
+
+                <div class="ranking-chart-wrapper">
+                    <canvas id="chart-ranking"></canvas>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- INSIGHT -->
+        <section class="insight-section">
+            <div class="section-heading">
+                <div>
+                    <h2>Insight dan Temuan</h2>
+                    <p>Ringkasan informasi penting dari data TBC</p>
+                </div>
+            </div>
+
+            <div class="insight-card">
+                <div class="insight-icon">✦</div>
+                <div>
+                    <h3>Temuan Data</h3>
+                    <div id="insight-content">
+                        <p>Insight akan ditampilkan setelah data berhasil dimuat.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- DATA TABLE -->
+        <section class="table-section">
+            <div class="section-heading">
+                <div>
+                    <h2>Data Penyakit TBC</h2>
+                    <p>Rincian data berdasarkan kabupaten/kota dan tahun</p>
+                </div>
+                <span id="total-data" class="section-tag">0 Data</span>
+            </div>
+
+            <div class="table-card">
+                <div class="table-toolbar">
+                    <input
+                        type="text"
+                        id="search-data"
+                        placeholder="Cari kabupaten/kota..."
+                    >
+                </div>
+
+                <div class="table-responsive">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>No.</th>
+                                <th>Tahun</th>
+                                <th>Kabupaten/Kota</th>
+                                <th>IR</th>
+                                <th>CNR</th>
+                                <th>CFR</th>
+                                <th>SR</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="table-body">
+                            <tr>
+                                <td colspan="7">Memuat data...</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="table-footer">
+                    <p id="table-info">Menampilkan data</p>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer class="dashboard-footer">
+            <p>Dashboard Pemantauan Penyakit TBC</p>
+            <p>Sumber data: Dinas Kesehatan Provinsi Jawa Tengah</p>
+            <p>Periode pengamatan 2022–2025</p>
+        </footer>
+
+    </div>
+
+    <!-- JAVASCRIPT -->
+    <script src="tbc.js"></script>
+
+</body>
+</html>
